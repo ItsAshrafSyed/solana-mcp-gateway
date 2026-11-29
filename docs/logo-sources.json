@@ -1,0 +1,146 @@
+[
+  {
+    "brand": "solana",
+    "homepage": "https://solana.com/",
+    "source": "https://raw.githubusercontent.com/solana-foundation/explorer/master/public/favicon.ico",
+    "asset": "/logos/solana.png"
+  },
+  {
+    "brand": "helius",
+    "homepage": "https://www.helius.dev/",
+    "source": "https://www.helius.dev/apple-touch-icon.png",
+    "asset": "/logos/helius.png"
+  },
+  {
+    "brand": "vybe",
+    "homepage": "https://www.vybenetwork.com/",
+    "source": "https://cdn.prod.website-files.com/68d2e1ad45c7226a56eb48ec/68d2e1ad45c7226a56eb48f6_webclip.png",
+    "asset": "/logos/vybe.png"
+  },
+  {
+    "brand": "dflow",
+    "homepage": "https://dflow.net/",
+    "source": "https://dflow.net/favicon/apple-touch-icon.png",
+    "asset": "/logos/dflow.png"
+  },
+  {
+    "brand": "sendai",
+    "homepage": "https://www.sendai.fun/",
+    "source": "https://github.com/sendaifun.png",
+    "asset": "/logos/sendai.png"
+  },
+  {
+    "brand": "jupiter",
+    "homepage": "https://jup.ag/",
+    "source": "https://jup.ag/apple-touch-icon.png",
+    "asset": "/logos/jupiter.png"
+  },
+  {
+    "brand": "birdeye",
+    "homepage": "https://birdeye.so/",
+    "source": "https://birdeye.so/favicon.ico",
+    "asset": "/logos/birdeye.png"
+  },
+  {
+    "brand": "bitquery",
+    "homepage": "https://bitquery.io/",
+    "source": "https://bitquery.io/favicon/apple-touch-icon.png",
+    "asset": "/logos/bitquery.png"
+  },
+  {
+    "brand": "quicknode",
+    "homepage": "https://www.quicknode.com/",
+    "source": "https://www.quicknode.com/apple-icon.png?35c80998898c0cd5",
+    "asset": "/logos/quicknode.png"
+  },
+  {
+    "brand": "getblock",
+    "homepage": "https://getblock.io/",
+    "source": "https://getblock.io/favicon.png",
+    "asset": "/logos/getblock.png"
+  },
+  {
+    "brand": "chainstack",
+    "homepage": "https://chainstack.com/",
+    "source": "https://chainstack.com/wp-content/uploads/2019/03/favicon.ico",
+    "asset": "/logos/chainstack.png"
+  },
+  {
+    "brand": "nansen",
+    "homepage": "https://www.nansen.ai/",
+    "source": "https://framerusercontent.com/images/NKwtRwJIxYWpzW6NWnqma6yeJ0.png",
+    "asset": "/logos/nansen.png"
+  },
+  {
+    "brand": "dune",
+    "homepage": "https://dune.com/",
+    "source": "https://dune.com/assets/apple-touch-icon.png",
+    "asset": "/logos/dune.png"
+  },
+  {
+    "brand": "pyth",
+    "homepage": "https://www.pyth.network/",
+    "source": "https://framerusercontent.com/images/wbVGNRExoWHr9jEjGPdn4Bn8ZA.png",
+    "asset": "/logos/pyth.png"
+  },
+  {
+    "brand": "phantom",
+    "homepage": "https://phantom.com/",
+    "source": "https://phantom.com/_web_platform_assets/apple-touch-icon.png",
+    "asset": "/logos/phantom.png"
+  },
+  {
+    "brand": "dexpaprika",
+    "homepage": "https://dexpaprika.com/",
+    "source": "https://dexpaprika.com/apple-touch-icon.png",
+    "asset": "/logos/dexpaprika.png"
+  },
+  {
+    "brand": "coingecko",
+    "homepage": "https://www.coingecko.com/",
+    "source": "https://www.coingecko.com/favicon.ico",
+    "asset": "/logos/coingecko.png"
+  },
+  {
+    "brand": "debridge",
+    "homepage": "https://debridge.com/",
+    "source": "https://debridge.com/assets/img/meta/apple-touch-icon.png",
+    "asset": "/logos/debridge.png"
+  },
+  {
+    "brand": "allbridge",
+    "homepage": "https://allbridge.io/",
+    "source": "https://allbridge.io/assets/icons/favicons/apple-touch-icon-06-02-2026.png",
+    "asset": "/logos/allbridge.png"
+  },
+  {
+    "brand": "envio",
+    "homepage": "https://envio.dev/",
+    "source": "https://envio.dev/apple-touch-icon.png",
+    "asset": "/logos/envio.png"
+  },
+  {
+    "brand": "openchainbench",
+    "homepage": "https://openchainbench.com/",
+    "source": "https://openchainbench.com/apple-icon?a176c0d39ce7b342",
+    "asset": "/logos/openchainbench.png"
+  },
+  {
+    "brand": "agentshare",
+    "homepage": "https://agentshare.dev/",
+    "source": "https://agentshare.dev/static/brand/apple-touch-icon-180.png",
+    "asset": "/logos/agentshare.png"
+  },
+  {
+    "brand": "aurus",
+    "homepage": "https://www.aur.us/",
+    "source": "https://www.aur.us/webclip.png",
+    "asset": "/logos/aurus.png"
+  },
+  {
+    "brand": "altitude",
+    "homepage": "https://altitude.xyz/",
+    "source": "https://altitude.xyz/favicon-512.png",
+    "asset": "/logos/altitude.png"
+  }
+]
