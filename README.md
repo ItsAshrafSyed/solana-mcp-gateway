@@ -1,6 +1,8 @@
 # Solana MCP Atlas
 
-A Next.js App Router directory of Solana MCP servers, built with React and TypeScript.
+Solana MCP Atlas is a curated directory of Solana Model Context Protocol servers for developers using AI clients. Search by server, tool, or use case; filter by category, hosting mode, and ecosystem; and open source links and setup details. Listings with supported remote endpoints include copyable connection configuration.
+
+Built with Next.js App Router, React, and TypeScript, the directory uses a source-maintained catalog shared by the website and `/catalog.json`. It does not operate an MCP gateway or verify live endpoint availability.
 
 ## Run locally
 
